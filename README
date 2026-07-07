@@ -1,0 +1,40 @@
+# Tippin 📱
+
+Tippin is a modern iOS tip calculator designed to make splitting bills and calculating gratuity quick, accurate, and effortless. Built using **SwiftUI**, the app focuses on providing a clean user experience with real-time calculations and customizable tipping options.
+
+## Features
+
+- 💰 Calculate tips instantly
+- 👥 Split bills among multiple people
+- 🎯 Customizable tip percentages
+- ⚡ Real-time calculation updates
+- 🌙 Dark mode support
+- 📊 Built-in statistics screen
+- 🎨 Modern SwiftUI interface
+
+## Technologies
+
+- Swift
+- SwiftUI
+- Xcode
+- Git
+- GitHub
+
+## Why I Built Tippin
+
+I created Tippin to strengthen my iOS development skills while learning SwiftUI and Apple's design principles. This project allowed me to practice building responsive user interfaces, managing application state, and creating a polished mobile experience from the ground up.
+
+## Future Improvements
+
+- Receipt scanning with OCR
+- Tip history
+- Apple Pay integration
+- Currency conversion
+- Widgets
+- Apple Watch support
+
+## Author
+
+**Sade Adeaca**
+
+Computer Science Graduate | Software Developer
